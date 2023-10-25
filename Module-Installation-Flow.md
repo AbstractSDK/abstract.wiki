@@ -13,7 +13,7 @@ A clear flow for module installations needs to be established to ensure proper i
 - Post-install Hooks
 - Flush Flags
 - Instantiate2
-- To-Be Registered Cache
+- Self Registration
 
 ## Current Implementation
 
@@ -68,6 +68,15 @@ By using instantiate2 we can front-load module registration and permissioning. W
 * Good, improves gas usage
 * Bad, requires instantiate2 (do all chains support this yet?)
 * Bad, requires [thoughtful design](https://medium.com/cosmwasm/dev-note-3-limitations-of-instantiate2-and-how-to-deal-with-them-a3f946874230) around the instantiate2 salt.
+
+### Self-registration
+
+Adapters could self-register. Meaning they perform a call to the manager themselves that registers them. This could be done by setting the manager in a `Configurable` state that allows any contract to register itself to the manager while it is in that state. 
+
+* Good, ?
+* Bad, doesn't give contract execution permission during its instantiation, only after (like in a reply)
+* Bad, more gas usage.
+
 
 ## More Information
 [instantiate2](https://medium.com/cosmwasm/cosmwasm-1-2-5f10f4f653ea)
