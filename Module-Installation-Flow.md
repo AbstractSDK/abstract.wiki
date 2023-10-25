@@ -6,6 +6,7 @@ A clear flow for module installations needs to be established to ensure proper i
 
 1. A module can have dependencies. These dependencies need to be asserted.
 2. A module with a dependency might want to call it's dependency at instantiation. I.e. the dependency must already be part of the infrastructure at the moment of instantiation of the module. 
+3. A module could want to execute actions on the account at instantiation.
 
 ## Considered Options
 
