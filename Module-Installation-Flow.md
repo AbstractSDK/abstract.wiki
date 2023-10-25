@@ -1,7 +1,3 @@
----
-parent: Abstract ADRs
-nav_order: 9
----
 # Module Installation Flow
 
 ## Context and Problem Statement
