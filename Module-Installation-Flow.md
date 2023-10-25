@@ -1,3 +1,5 @@
+
+parent: Decisions
 # Module Installation Flow
 
 ## Context and Problem Statement
